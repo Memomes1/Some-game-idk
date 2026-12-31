@@ -124,14 +124,14 @@ int main() {
 		if (y == yp && x == xp) {
     		do{
       			point(&xp,&yp);
-    		}while(v[xo][yo] != ' ');
+    		}while(v[xp][yp] != ' ');
    			v[xp][yp]='@';
    			points +=1;
 		}
 		if (y == yo && x == xo) {
    			do{
     			obst(&xo,&yo);
-    		}while(v[xp][yp] != ' ');
+    		}while(v[x0][yo] != ' ');
     		v[xo][yo]='\225';
     		points-=1;
 		}
